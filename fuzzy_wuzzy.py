@@ -1,9 +1,9 @@
-use sgh.zajecia;
+use sgh.public;
 
 create or replace function fuzzy_ratio(text1 string, test2 string)
 returns int
 language python
-runtime_version = '3.8'
+runtime_version = '3.10'
 packages = ('fuzzywuzzy','python-levenshtein')
 handler = 'fuzzywuzzy'
 as
@@ -18,7 +18,7 @@ $$;
 create or replace function fuzzy_partial_ratio(text1 string, test2 string)
 returns int
 language python
-runtime_version = '3.8'
+runtime_version = '3.10'
 packages = ('fuzzywuzzy','python-levenshtein')
 handler = 'fuzzywuzzy'
 as
@@ -33,7 +33,7 @@ $$;
 create or replace function fuzzy_token_sort_ratio(text1 string, test2 string)
 returns int
 language python
-runtime_version = '3.8'
+runtime_version = '3.10'
 packages = ('fuzzywuzzy','python-levenshtein')
 handler = 'fuzzywuzzy'
 as
